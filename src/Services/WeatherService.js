@@ -8,7 +8,7 @@ const getFormattedWeatherData =async (searchParam)=>{
     const response = await fetch(BASE_URL);
     // const last4HourData = response;
     const formattedCurrentWeather =await response.json();
-    console.log("formattedCurrentWeather",formattedCurrentWeather)
+    // console.log("formattedCurrentWeather",formattedCurrentWeather)
     return formattedCurrentWeather;
 }
 
