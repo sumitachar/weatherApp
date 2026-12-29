@@ -19,7 +19,7 @@ const Inputs = ({ onCityChange, setTempscale, tempScale }) => {
 
   const handleLocationSearch = async () => {
     if (latitude !== '' && longitude !== '') {
-      const apiUrl = `https://api.opencagedata.com/geocode/v1/json?q=${latitude}+${longitude}&key=58a87770927b447da7a0b6e99b0af8ac`;
+      const apiUrl = `https://api.opencagedata.com/geocode/v1/json?q=${latitude}+${longitude}&key=${process.env.REACT_APP_OPENCAGE_API_KEY}`;
 
       try {
         const response = await fetch(apiUrl);
